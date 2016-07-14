@@ -8,6 +8,18 @@
 + show
 
 
+### MaioAdsListener
+
+- onInitialized
+- onChangedCanShow
+- onOpenAd
+- onStartedAd
+- onFinishedAd
+- onClickedAd
+- onClosedAd
+- onFailed
+
+### 
 
 ## Maio Class
 
@@ -205,3 +217,83 @@ zoneId
     if(MaioAds.canShow(ZONE_ID1))
         MaioAds.show(ZONE_ID1 );
 ```
+
+
+***
+
+## MaioAdsListener
+
+
++ onInitialized
+
+全てのゾーンの広告表示準備が完了したら呼ばれます。
+
+#### Declaration
+
+``` java
+void onInitialized()
+``` 
+
+
+***
+
++ onChangedCanShow
+
+広告の配信可能状態が変更されたら呼ばれます。
+
+
+####Declaration
+
+``` java
+void onChangedCanShow(String zoneId, boolean newValue)
+```
+
+
+#### Parameters
+
+zoneId
+
+広告の配信可能状態が変更されたゾーンの識別子
+
+newValue
+
+変更後のゾーンの状態。YES なら配信可能
+
+#### Example
+
+``` java
+
+void onChangedCanShow(String zoneId, boolean newValue) {
+
+    if(newValue){
+       if(MaioAds.canShow(zoneId))
+            MaioAds.show(zoneId);
+    }
+}
+
+``` 
+
+
+***
+
+
++ onStartedAd
+
+広告が再生される直前に呼ばれます。
+最初の再生開始の直前にのみ呼ばれ、リプレイ再生の直前には呼ばれません。
+
+#### Declaration
+
+``` java
+void onStartedAd(String zoneId)
+```
+
+#### Parameters
+
+zoneId
+
+広告が表示されるゾーンの識別子
+
+
+***
+
