@@ -1,4 +1,4 @@
-Maio Class
+### Maio Class
 
 + getSdkVersion
 + init
@@ -21,15 +21,18 @@ v1.0.2 以降
 
 Declaration
 
+``` java
     String getSdkVersion()
+```
 
 ***
 
 + init:
 
 SDK のセットアップを開始します。
-
+``` java
     void init(Activity activity, String mediaId, MaioAdsListener listener)
+```
 
 Parameters
 
@@ -47,6 +50,7 @@ SDK からの通知を受け取るデリゲート。
 
 Example
 
+``` java
     MaioAds.init(this, MEDIA_ID, new MaioAdsListener() {
         //SDK準備完了の処理
         @Override
@@ -72,6 +76,7 @@ Example
         //エラー時に呼ばれる処理
         public void onFailed(FailNotificationReasonreason, StringzoneId) {}
     });
+```
 
 ***
 
@@ -81,7 +86,9 @@ Example
 
 Declaration
 
+``` java
 void setAdTestMode(boolean testMode)
+```
 
 Parameters
 
@@ -92,12 +99,13 @@ testMode
 
 Example
 
+``` java
 
     //広告の配信テスト設定を行います。アプリをリリースする際にはコメントアウトして下さい。
     MaioAds.setAdTestMode(true);
     //動画広告初期化
     MaioAds.init(this, MEDIA_ID, new MaioAdsListener(){});
-
+```
 
 ***
 
@@ -107,7 +115,9 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 
 Declaration
 
+``` java    
     void setMaioAdsListener(final MaioAdsListener listener)
+```
 
 Parameters
 
@@ -125,10 +135,13 @@ maio SDK から通知を受け取るデリゲート
 
 Declaration
 
+``` java
     boolean canShow()
+```
 
+``` java
     boolean canShow(String zoneId)
-
+```
 
 Parameters
 
@@ -139,14 +152,17 @@ zoneId
 
 Example
 
+``` java
     //1ゾーン運用の場合
     if (MaioAds.canShow())
         MaioAds.show();
+```
 
+``` java
     //ゾーンを指定する場合は下記の呼び方
     if(MaioAds.canShow(ZONE_ID1))
         MaioAds.show(ZONE_ID1 );
-
+```
 
 ***
 
@@ -156,10 +172,13 @@ Example
 
 Declaration
 
-
+``` java
     void show()
+```
 
+``` java
     void show(String zoneId)
+```
 
 Parameters
 
@@ -169,10 +188,14 @@ zoneId
 
 Example
 
+``` java
     //1ゾーン運用の場合
     if (MaioAds.canShow())
         MaioAds.show();
+```
 
+``` java
     //ゾーンを指定する場合は下記の呼び方
     if(MaioAds.canShow(ZONE_ID1))
         MaioAds.show(ZONE_ID1 );
+```
