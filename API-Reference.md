@@ -19,7 +19,7 @@
 - onClosedAd
 - onFailed
 
-### 
+### FailNotificationReason
 
 ## Maio Class
 
@@ -382,3 +382,13 @@ SDK でエラーが生じた際に呼ばれます。
 ``` java
 void onFailed(FailNotificationReason reason, String zoneId)
 ```
+
+#### Parameters
+
+zoneId
+
+エラーに関連するゾーンの識別子
+
+reason
+
+エラーの理由を示す列挙値
