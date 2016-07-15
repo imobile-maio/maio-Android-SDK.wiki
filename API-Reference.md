@@ -1,4 +1,4 @@
-### Maio Class
+### MaioAds Class
 
 + getSdkVersion
 + init
@@ -32,7 +32,7 @@
 ***
 
 
-## Maio Class
+## MaioAds Class
 
 
 + getSdkVersion:
