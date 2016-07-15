@@ -8,7 +8,7 @@
 + show
 
 
-### MaioAdsListener
+### MaioAdsListener Class
 
 - onInitialized
 - onChangedCanShow
@@ -19,7 +19,7 @@
 - onClosedAd
 - onFailed
 
-### FailNotificationReason
+### FailNotificationReason Enum
 
 - AD_STOCK_OUT
 - RESPONSE
@@ -231,7 +231,7 @@ zoneId
 
 ***
 
-## MaioAdsListener
+## MaioAdsListener Class
 
 
 + onInitialized
@@ -407,7 +407,7 @@ reason
 ***
 
 
-## FailNotificationReason
+## FailNotificationReason Enum
 
 
 maio SDK のエラー種別（アプリ側への通知内容）
