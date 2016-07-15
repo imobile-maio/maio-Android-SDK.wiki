@@ -297,3 +297,63 @@ zoneId
 
 ***
 
++ onFinishedAd
+
+#### Declaration
+
+void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)
+
+
+#### Parameters
+
+zoneId
+
+広告を表示したゾーンの識別子
+
+playtime
+
+実際に再生された時間（秒）
+
+skipped
+
+動画がスキップされていたら YES、それ以外なら NO
+
+duration
+
+動画の再生時間（秒）
+
+
+#### Example
+
+``` java
+    public void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId) {
+    // TODO: ユーザへのリワード付与処理
+    }
+``` 
+
+
+***
+
++ onClickedAd
+
+広告がクリックされ、ストアや外部リンクへ遷移した時に呼ばれます。
+
+
+#### Declaration
+
+``` java
+onClickedAd(StringzoneId)
+``` 
+
+#### Parameters
+
+zoneId
+
+広告がクリックされたゾーンの識別子
+
+
+***
+
++ onClickedAd
+
+
