@@ -21,6 +21,14 @@
 
 ### FailNotificationReason
 
+-AD_STOCK_OUT
+-RESPONSE
+-NETWORK_NOT_READY
+-NETWORK
+-UNKNOWN
+-VIDEO
+
+
 ## Maio Class
 
 ***
