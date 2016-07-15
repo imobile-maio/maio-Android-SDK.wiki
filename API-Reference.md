@@ -35,7 +35,7 @@
 ## MaioAds Class
 
 
-+ getSdkVersion:
++ getSdkVersion
 
 maio SDK のバージョンを返します。
 
@@ -51,7 +51,7 @@ v1.0.2 以降
 
 ***
 
-+ init:
++ init
 
 SDK のセットアップを開始します。
 
@@ -83,32 +83,39 @@ SDK からの通知を受け取るデリゲート。
         //SDK準備完了の処理
         @Override
         public void onInitialized() {}
+
         //変更時の処理
         @Override
-        public void onChangedCanShow(StringzoneId, booleannewValue) {}
+        public void onChangedCanShow(String zoneId, boolean newValue) {}
+        
         @Override
         //再生直前に呼ばれる処理
-        public void onOpenAd(StringzoneId) {}
+        public void onOpenAd(String zoneId) {}
+        
         @Override
         //再生時に呼ばれる処理
-        public void onStartedAd(StringzoneId) {}
+        public void onStartedAd(String zoneId) {}
+        
         @Override
         //再生終了時に呼ばれる処理
-        public void onFinishedAd(intplaytime, booleanskipped, intduration, String zoneId) {}
+        public void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId) {}
+        
         @Override
         //広告が閉じられた際の処理
-        public void onClosedAd(StringzoneId) {}
+        public void onClosedAd(String zoneId) {}
+        
         @Override
-        //広告クリック時に呼ばれる処理public void onClickedAd(StringzoneId){}
+        //広告クリック時に呼ばれる処理public void onClickedAd(String zoneId){}
+        
         @Override
         //エラー時に呼ばれる処理
-        public void onFailed(FailNotificationReasonreason, StringzoneId) {}
+        public void onFailed(FailNotificationReason reason, String zoneId) {}
     });
 ```
 
 ***
 
-+ setAdTestMode:
++ setAdTestMode
 
 広告の配信テストを行うかどうかを設定します。
 
@@ -131,13 +138,15 @@ testMode
 
     //広告の配信テスト設定を行います。アプリをリリースする際にはコメントアウトして下さい。
     MaioAds.setAdTestMode(true);
+
     //動画広告初期化
-    MaioAds.init(this, MEDIA_ID, new MaioAdsListener(){});
+    MaioAds.init(this, MEDIA_ID, new MaioAdsListener(){
+    });
 ```
 
 ***
 
-+ setMaioAdsListener:
++ setMaioAdsListener
 
 maio SDK からの通知を受け取るデリゲートをセットします。
 
@@ -156,7 +165,7 @@ maio SDK から通知を受け取るデリゲート
 
 ***
 
-+ canShow:
++ canShow
 
 ゾーンの広告表示準備が整っていれば YES、そうでなければ NO を返します。
 
@@ -182,19 +191,21 @@ zoneId
 
 ``` java
     //1ゾーン運用の場合
-    if (MaioAds.canShow())
+    if (MaioAds.canShow()) {
         MaioAds.show();
+    }
 ```
 
 ``` java
     //ゾーンを指定する場合は下記の呼び方
-    if(MaioAds.canShow(ZONE_ID1))
-        MaioAds.show(ZONE_ID1 );
+    if(MaioAds.canShow(ZONE_ID1)) {
+        MaioAds.show(ZONE_ID1);
+    }
 ```
 
 ***
 
-+ show:
++ show
 
 ゾーンの広告を表示します。
 
@@ -218,14 +229,16 @@ zoneId
 
 ``` java
     //1ゾーン運用の場合
-    if (MaioAds.canShow())
+    if (MaioAds.canShow()) {
         MaioAds.show();
+    }
 ```
 
 ``` java
     //ゾーンを指定する場合は下記の呼び方
-    if(MaioAds.canShow(ZONE_ID1))
-        MaioAds.show(ZONE_ID1 );
+    if(MaioAds.canShow(ZONE_ID1)) {
+        MaioAds.show(ZONE_ID1);
+    }
 ```
 
 
@@ -274,10 +287,8 @@ newValue
 ``` java
 
 void onChangedCanShow(String zoneId, boolean newValue) {
-
     if(newValue){
-       if(MaioAds.canShow(zoneId))
-            MaioAds.show(zoneId);
+        MaioAds.show(zoneId);
     }
 }
 
@@ -311,8 +322,9 @@ zoneId
 
 #### Declaration
 
+``` java
 void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)
-
+```
 
 #### Parameters
 
@@ -337,7 +349,7 @@ duration
 
 ``` java
     public void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId) {
-    // TODO: ユーザへのリワード付与処理
+        // TODO: ユーザへのリワード付与処理
     }
 ``` 
 
@@ -352,7 +364,7 @@ duration
 #### Declaration
 
 ``` java
-onClickedAd(StringzoneId)
+onClickedAd(String zoneId)
 ``` 
 
 #### Parameters
@@ -366,6 +378,8 @@ zoneId
 
 + onClosedAd
 
+広告が閉じられた際に呼ばれます。
+
 
 #### Declaration
 
@@ -378,7 +392,7 @@ void onClosedAd(StringzoneId)
 
 zoneId
 
-広告がクリックされたゾーンの識別子
+広告が閉じられたゾーンの識別子
 
 
 ***
