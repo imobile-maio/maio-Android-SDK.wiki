@@ -354,6 +354,31 @@ zoneId
 
 ***
 
-+ onClickedAd
++ onClosedAd
 
 
+#### Declaration
+
+``` java
+void onClosedAd(StringzoneId)
+``` 
+
+
+#### Parameters
+
+zoneId
+
+広告がクリックされたゾーンの識別子
+
+
+***
+
++ onFailed
+
+SDK でエラーが生じた際に呼ばれます。
+
+#### Declaration
+
+``` java
+void onFailed(FailNotificationReason reason, String zoneId)
+```
