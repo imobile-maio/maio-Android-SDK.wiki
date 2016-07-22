@@ -1,5 +1,3 @@
-# Project Setup - Eclipse
-
 ## 1. SDK の導入
 
 プロジェクトの lib フォルダに、 maio.jar をドラッグ＆ドロップしてください。
