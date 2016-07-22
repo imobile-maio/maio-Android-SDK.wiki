@@ -1,5 +1,3 @@
-# Project Setup - Android Studio
-
 ## 1. SDKの導入
 
 プロジェクトの lib フォルダに、 maio.jar をドラッグ＆ドロップしてください。
