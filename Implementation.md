@@ -1,5 +1,3 @@
-# Implementation
-
 ## 1. 広告の表示方法
 
 以下は、Project Setup ( [Android Studio](https://github.com/imobile-maio/maio-Android-SDK/wiki/Project-Setup---Android-Studio) | [Eclipse](https://github.com/imobile-maio/maio-Android-SDK/wiki/Project-Setup---Eclipse) )が完了していることを前提とします。
