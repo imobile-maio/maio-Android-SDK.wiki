@@ -41,7 +41,7 @@ google-play-services_lib を選択し、[OK]をクリックします。
 
 ## 3. Android Manifest の設定
 
-  Eclipse では MaioSDK アクティビティ、Google Play Services、パーミッションの追加を行います。
+  Eclipse では MaioSDK アクティビティ、 Google Play Services 、パーミッションの追加を行います。
 
   サンプル
 
