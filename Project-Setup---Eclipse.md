@@ -47,9 +47,14 @@ google-play-services_lib を選択し、[OK]をクリックします。
 
   ```xml
   <?xml version="1.0" encoding="utf-8"?>
-    <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.example.test" android:versionCode="1" android:versionName="1.0" >
+    <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+              package="com.example.test" 
+              android:versionCode="1" 
+              android:versionName="1.0" >
         <uses-sdk android:minSdkVersion="10" android:targetSdkVersion="23" />
-        <application android:icon="@drawable/ic_launcher" android:label="@string/app_name" android:theme="@style/Theme.AppCompat" >
+        <application android:icon="@drawable/ic_launcher"
+                     android:label="@string/app_name" 
+                     android:theme="@style/Theme.AppCompat" >
         <activity android:name=".MainActivity" android:label="@string/app_name" >
         <intent-filter>
         <action android:name="android.intent.action.MAIN" />
@@ -71,7 +76,8 @@ google-play-services_lib を選択し、[OK]をクリックします。
         </intent-filter>
         </activity>
         <!--Google Play Services の設定追加-->
-        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" />
+        <meta-data android:name="com.google.android.gms.version" 
+                   android:value="@integer/google_play_services_version" />
         </application>
         <!--パーミッションの追加-->
         <uses-permission android:name="android.permission.INTERNET" />
