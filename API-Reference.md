@@ -105,7 +105,8 @@ SDK からの通知を受け取るデリゲート。
         public void onClosedAd(String zoneId) {}
         
         @Override
-        //広告クリック時に呼ばれる処理public void onClickedAd(String zoneId){}
+        //広告クリック時に呼ばれる処理
+        public void onClickedAd(String zoneId){}
         
         @Override
         //エラー時に呼ばれる処理
@@ -129,7 +130,7 @@ void setAdTestMode(boolean testMode)
 
 testMode
 
-広告のテスト配信を行う場合には YES、それ以外なら NO。
+広告のテスト配信を行う場合には YES、それ以外なら NO。  
 アプリ開発中は YES にし、ストアに提出する際には NO にして下さい（既定値は NO）。
 
 #### Example
@@ -300,7 +301,7 @@ void onChangedCanShow(String zoneId, boolean newValue) {
 
 + onStartedAd
 
-広告が再生される直前に呼ばれます。
+広告が再生される直前に呼ばれます。  
 最初の再生開始の直前にのみ呼ばれ、リプレイ再生の直前には呼ばれません。
 
 #### Declaration
@@ -399,7 +400,8 @@ zoneId
 
 + onFailed
 
-SDK でエラーが生じた際に呼ばれます。
+SDK 内でエラーを検知した際に呼ばれます。  
+発生タイミングは不定ですので、ログ出力やエラー計測以外の**具体的な処理（ビジネスロジック等）を行わないで**下さい。
 
 #### Declaration
 
