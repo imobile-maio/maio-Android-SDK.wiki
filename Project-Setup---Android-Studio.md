@@ -54,6 +54,7 @@ Android Manifest に以下の`<activity>`タグを追加してください。
     </intent-filter>
     </activity>
     <!-- ここまで -->
+    </application>
 </manifest>
 ```
 
