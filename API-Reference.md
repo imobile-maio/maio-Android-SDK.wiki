@@ -155,14 +155,32 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 
 #### canShow()
 
-ゾーンの広告表示準備が整っていれば YES、そうでなければ NO を返します。
-
+ゾーンの広告表示準備が整っていれば YES、そうでなければ NO を返します。  
+※1ゾーン運用の場合。
 
 ##### Declaration
 
 ``` java
     boolean canShow()
 ```
+
+##### Example
+
+``` java
+    if (MaioAds.canShow()) {
+        MaioAds.show();
+    }
+```
+
+***
+
+#### canShow(String zoneId)
+
+ゾーンの広告表示準備が整っていれば YES、そうでなければ NO を返します。  
+※ゾーンを指定する場合。
+
+
+##### Declaration
 
 ``` java
     boolean canShow(String zoneId)
@@ -174,18 +192,9 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 
   広告の表示準備が整っているか確認したいゾーンの識別子
 
-
 ##### Example
 
 ``` java
-    //1ゾーン運用の場合
-    if (MaioAds.canShow()) {
-        MaioAds.show();
-    }
-```
-
-``` java
-    //ゾーンを指定する場合は下記の呼び方
     if(MaioAds.canShow(ZONE_ID1)) {
         MaioAds.show(ZONE_ID1);
     }
@@ -195,13 +204,31 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 
 #### show()
 
-ゾーンの広告を表示します。
+ゾーンの広告を表示します。  
+※1ゾーン運用の場合。
 
 ##### Declaration
 
 ``` java
     void show()
 ```
+
+##### Example
+
+``` java
+    if (MaioAds.canShow()) {
+        MaioAds.show();
+    }
+```
+
+***
+
+#### show(String zoneId)
+
+ゾーンの広告を表示します。  
+※ゾーンを指定する場合。
+
+##### Declaration
 
 ``` java
     void show(String zoneId)
@@ -216,14 +243,6 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 ##### Example
 
 ``` java
-    //1ゾーン運用の場合
-    if (MaioAds.canShow()) {
-        MaioAds.show();
-    }
-```
-
-``` java
-    //ゾーンを指定する場合は下記の呼び方
     if(MaioAds.canShow(ZONE_ID1)) {
         MaioAds.show(ZONE_ID1);
     }
