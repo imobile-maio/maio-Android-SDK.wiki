@@ -345,7 +345,7 @@ void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)
 
 ***
 
-#### onClickedAd
+#### onClickedAd(String zoneId)
 
 広告がクリックされ、ストアや外部リンクへ遷移した時に呼ばれます。
 
