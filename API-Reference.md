@@ -27,21 +27,17 @@
 - UNKNOWN
 - VIDEO
 
-
-***
-
-
 ## MaioAds Class
 
 #### getSdkVersion()
 
 maio SDK のバージョンを返します。
 
-Version
+##### Version
 
 v1.0.2 以降
 
-#### Declaration
+##### Declaration
 
 ``` java
     String getSdkVersion()
@@ -54,27 +50,27 @@ v1.0.2 以降
 SDK のセットアップを開始します。
 
 
-#### Declaration
+##### Declaration
 
 ``` java
     void init(Activity activity, String mediaId, MaioAdsListener listener)
 ```
 
-#### Parameters
+##### Parameters
 
-activity
+* *activity*  
 
-アプリのアクティビティ
+  アプリのアクティビティ
 
-mediaId
+* *mediaId*  
 
-管理画面にて発行されるアプリ識別子
+  管理画面にて発行されるアプリ識別子
 
-listener
+* *listener*  
 
-SDK からの通知を受け取るデリゲート。
+  SDK からの通知を受け取るデリゲート
 
-#### Example
+##### Example
 
 ``` java
     MaioAds.init(this, MEDIA_ID, new MaioAdsListener() {
@@ -118,20 +114,20 @@ SDK からの通知を受け取るデリゲート。
 
 広告の配信テストを行うかどうかを設定します。
 
-#### Declaration
+##### Declaration
 
 ``` java
 void setAdTestMode(boolean testMode)
 ```
 
-#### Parameters
+##### Parameters
 
-testMode
+* *testMode*
 
-広告のテスト配信を行う場合には YES、それ以外なら NO。  
-アプリ開発中は YES にし、ストアに提出する際には NO にして下さい（既定値は NO）。
+  広告のテスト配信を行う場合には YES、それ以外なら NO。  
+  アプリ開発中は YES にし、ストアに提出する際には NO にして下さい（既定値は NO）。
 
-#### Example
+##### Example
 
 ``` java
 
@@ -149,17 +145,17 @@ testMode
 
 maio SDK からの通知を受け取るデリゲートをセットします。
 
-#### Declaration
+##### Declaration
 
 ``` java    
     void setMaioAdsListener(final MaioAdsListener listener)
 ```
 
-#### Parameters
+##### Parameters
 
-listener
+* *listener*
 
-maio SDK から通知を受け取るデリゲート
+  maio SDK から通知を受け取るデリゲート
 
 
 ***
@@ -169,7 +165,7 @@ maio SDK から通知を受け取るデリゲート
 ゾーンの広告表示準備が整っていれば YES、そうでなければ NO を返します。
 
 
-#### Declaration
+##### Declaration
 
 ``` java
     boolean canShow()
@@ -179,14 +175,14 @@ maio SDK から通知を受け取るデリゲート
     boolean canShow(String zoneId)
 ```
 
-#### Parameters
+##### Parameters
 
-zoneId
+* *zoneId*
 
-広告の表示準備が整っているか確認したいゾーンの識別子
+  広告の表示準備が整っているか確認したいゾーンの識別子
 
 
-#### Example
+##### Example
 
 ``` java
     //1ゾーン運用の場合
@@ -208,7 +204,7 @@ zoneId
 
 ゾーンの広告を表示します。
 
-#### Declaration
+##### Declaration
 
 ``` java
     void show()
@@ -218,13 +214,13 @@ zoneId
     void show(String zoneId)
 ```
 
-#### Parameters
+##### Parameters
 
-zoneId
+* *zoneId*
 
-広告を表示したいゾーンの識別子
+  広告を表示したいゾーンの識別子
 
-#### Example
+##### Example
 
 ``` java
     //1ゾーン運用の場合
