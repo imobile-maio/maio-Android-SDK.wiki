@@ -4,8 +4,9 @@
 [setAdTestMode(boolean testMode)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setadtestmodeboolean-testmode)  
 [setMaioAdsListener(final MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setmaioadslistenerfinal-maioadslistener-listener)  
 [canShow()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#canshow)  
-[show()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#show)
-
+[canShow(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#canshowstring-zoneid)  
+[show()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#show)  
+[show(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#showstring-zoneid)
 
 ### MaioAdsListener Class
 
