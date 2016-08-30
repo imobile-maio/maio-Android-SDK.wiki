@@ -34,7 +34,7 @@ v1.0.2 以降
 ##### Declaration
 
 ``` java
-    String getSdkVersion()
+    public static String getSdkVersion()
 ```
 
 ***
@@ -47,7 +47,7 @@ SDK のセットアップを開始します。
 ##### Declaration
 
 ``` java
-    void init(Activity activity, String mediaId, MaioAdsListener listener)
+    public static void init(Activity activity, String mediaId, MaioAdsListener listener)
 ```
 
 ##### Parameters
@@ -111,7 +111,7 @@ SDK のセットアップを開始します。
 ##### Declaration
 
 ``` java
-void setAdTestMode(boolean testMode)
+public static void setAdTestMode(boolean testMode)
 ```
 
 ##### Parameters
@@ -142,7 +142,7 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 ##### Declaration
 
 ``` java    
-    void setMaioAdsListener(final MaioAdsListener listener)
+    public static void setMaioAdsListener(final MaioAdsListener listener)
 ```
 
 ##### Parameters
@@ -162,7 +162,7 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 ##### Declaration
 
 ``` java
-    boolean canShow()
+    public static boolean canShow()
 ```
 
 ##### Example
@@ -184,7 +184,7 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 ##### Declaration
 
 ``` java
-    boolean canShow(String zoneId)
+    public static boolean canShow(String zoneId)
 ```
 
 ##### Parameters
@@ -211,7 +211,7 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 ##### Declaration
 
 ``` java
-    void show()
+    public static void show()
 ```
 
 ##### Example
@@ -232,7 +232,7 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 ##### Declaration
 
 ``` java
-    void show(String zoneId)
+    public static void show(String zoneId)
 ```
 
 ##### Parameters
