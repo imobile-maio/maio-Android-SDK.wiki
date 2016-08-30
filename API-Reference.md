@@ -11,7 +11,7 @@
 
 [onInitialized()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#oninitialized)  
 [onChangedCanShow(String zoneId, boolean newValue)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onchangedcanshowstring-zoneid-boolean-newvalue)  
-onOpenAd  
+[onOpenAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onopenadstring-zoneid)  
 [onStartedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onstartedadstring-zoneid)  
 [onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onfinishedadint-playtime-boolean-skipped-int-duration-string-zoneid)  
 [onClickedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onclickedadstring-zoneid)  
