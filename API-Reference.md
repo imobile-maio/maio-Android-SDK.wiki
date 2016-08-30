@@ -1,10 +1,10 @@
 ### MaioAds Class
-[getSdkVersion()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#getsdkversion)  
-[init(Activity activity, String mediaId, MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#initactivity-activity-string-mediaid-maioadslistener-listener)  
-[setAdTestMode(boolean testMode)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#setadtestmodeboolean-testmode)  
-[setMaioAdsListener(final MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#setmaioadslistenerfinal-maioadslistener-listener)  
-[canShow()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#canshow)  
-[show()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#show)
+[getSdkVersion()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#getsdkversion)  
+[init(Activity activity, String mediaId, MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#initactivity-activity-string-mediaid-maioadslistener-listener)  
+[setAdTestMode(boolean testMode)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setadtestmodeboolean-testmode)  
+[setMaioAdsListener(final MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setmaioadslistenerfinal-maioadslistener-listener)  
+[canShow()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#canshow)  
+[show()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#show)
 
 
 ### MaioAdsListener Class
