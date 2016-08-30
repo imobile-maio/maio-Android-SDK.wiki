@@ -302,8 +302,7 @@ void onOpenAd(String zoneId)
 
 #### onStartedAd(String zoneId)
 
-広告が再生される直前に呼ばれます。  
-最初の再生開始の直前にのみ呼ばれ、リプレイ再生の直前には呼ばれません。
+広告再生時に呼ばれます。
 
 ##### Declaration
 
@@ -315,7 +314,7 @@ void onStartedAd(String zoneId)
 
 * *zoneId*
 
-  広告が表示されるゾーンの識別子
+  広告が表示されたゾーンの識別子
 
 ***
 
