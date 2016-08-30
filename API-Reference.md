@@ -259,9 +259,8 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 ##### Declaration
 
 ``` java
-void onInitialized()
+public void onInitialized()
 ``` 
-
 
 ***
 
@@ -269,11 +268,10 @@ void onInitialized()
 
 広告の配信可能状態が変更されたら呼ばれます。
 
-
 ##### Declaration
 
 ``` java
-void onChangedCanShow(String zoneId, boolean newValue)
+public void onChangedCanShow(String zoneId, boolean newValue)
 ```
 
 
@@ -309,7 +307,7 @@ void onChangedCanShow(String zoneId, boolean newValue) {
 ##### Declaration
 
 ``` java
-void onOpenAd(String zoneId)
+public void onOpenAd(String zoneId)
 ```
 
 ##### Parameters
@@ -327,7 +325,7 @@ void onOpenAd(String zoneId)
 ##### Declaration
 
 ``` java
-void onStartedAd(String zoneId)
+public void onStartedAd(String zoneId)
 ```
 
 ##### Parameters
@@ -346,7 +344,7 @@ void onStartedAd(String zoneId)
 ##### Declaration
 
 ``` java
-void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)
+public void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)
 ```
 
 ##### Parameters
@@ -384,7 +382,7 @@ void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)
 ##### Declaration
 
 ``` java
-onClickedAd(String zoneId)
+public void onClickedAd(String zoneId)
 ``` 
 
 ##### Parameters
@@ -395,14 +393,14 @@ onClickedAd(String zoneId)
 
 ***
 
-#### onClosedAd(StringzoneId)
+#### onClosedAd(String zoneId)
 
 広告が閉じられた際に呼ばれます。
 
 ##### Declaration
 
 ``` java
-void onClosedAd(StringzoneId)
+public void onClosedAd(String zoneId)
 ``` 
 
 ##### Parameters
@@ -421,7 +419,7 @@ SDK 内でエラーを検知した際に呼ばれます。
 ##### Declaration
 
 ``` java
-void onFailed(FailNotificationReason reason, String zoneId)
+public void onFailed(FailNotificationReason reason, String zoneId)
 ```
 
 ##### Parameters
