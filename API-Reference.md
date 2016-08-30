@@ -9,23 +9,16 @@
 
 ### MaioAdsListener Class
 
-- onInitialized
-- onChangedCanShow
-- onOpenAd
-- onStartedAd
-- onFinishedAd
-- onClickedAd
-- onClosedAd
-- onFailed
+[onInitialized()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#oninitialized)  
+[onChangedCanShow(String zoneId, boolean newValue)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onchangedcanshowstring-zoneid-boolean-newvalue)  
+onOpenAd  
+[onStartedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onstartedadstring-zoneid)  
+[onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onfinishedadint-playtime-boolean-skipped-int-duration-string-zoneid)  
+[onClickedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onclickedadstring-zoneid)  
+[onClosedAd(StringzoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onclosedadstringzoneid)  
+[onFailed(FailNotificationReason reason, String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onfailedfailnotificationreason-reason-string-zoneid)  
 
-### FailNotificationReason Enum
-
-- AD_STOCK_OUT
-- RESPONSE
-- NETWORK_NOT_READY
-- NETWORK
-- UNKNOWN
-- VIDEO
+### [FailNotificationReason Enum](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#failnotificationreason-enum-1)  
 
 ## MaioAds Class
 
