@@ -236,17 +236,14 @@ maio SDK からの通知を受け取るデリゲートをセットします。
     }
 ```
 
-
-***
-
 ## MaioAdsListener Class
 
 
-+ onInitialized
+#### onInitialized()
 
 全てのゾーンの広告表示準備が完了したら呼ばれます。
 
-#### Declaration
+##### Declaration
 
 ``` java
 void onInitialized()
@@ -255,29 +252,29 @@ void onInitialized()
 
 ***
 
-+ onChangedCanShow
+#### onChangedCanShow(String zoneId, boolean newValue)
 
 広告の配信可能状態が変更されたら呼ばれます。
 
 
-####Declaration
+##### Declaration
 
 ``` java
 void onChangedCanShow(String zoneId, boolean newValue)
 ```
 
 
-#### Parameters
+##### Parameters
 
-zoneId
+* *zoneId*
 
-広告の配信可能状態が変更されたゾーンの識別子
+  広告の配信可能状態が変更されたゾーンの識別子
 
-newValue
+* *newValue*
 
-変更後のゾーンの状態。YES なら配信可能
+  変更後のゾーンの状態。YES なら配信可能
 
-#### Example
+##### Example
 
 ``` java
 
@@ -293,54 +290,52 @@ void onChangedCanShow(String zoneId, boolean newValue) {
 ***
 
 
-+ onStartedAd
+#### onStartedAd(String zoneId)
 
 広告が再生される直前に呼ばれます。  
 最初の再生開始の直前にのみ呼ばれ、リプレイ再生の直前には呼ばれません。
 
-#### Declaration
+##### Declaration
 
 ``` java
 void onStartedAd(String zoneId)
 ```
 
-#### Parameters
+##### Parameters
 
-zoneId
+* *zoneId*
 
-広告が表示されるゾーンの識別子
-
+  広告が表示されるゾーンの識別子
 
 ***
 
-+ onFinishedAd
+#### onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)
 
-#### Declaration
+##### Declaration
 
 ``` java
 void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)
 ```
 
-#### Parameters
+##### Parameters
 
-zoneId
+* *zoneId*
 
-広告を表示したゾーンの識別子
+  広告を表示したゾーンの識別子
 
-playtime
+* *playtime*
 
-実際に再生された時間（秒）
+  実際に再生された時間（秒）
 
-skipped
+* *skipped*
 
-動画がスキップされていたら YES、それ以外なら NO
+  動画がスキップされていたら YES、それ以外なら NO
 
-duration
+* *duration*
 
-動画の再生時間（秒）
+  動画の再生時間（秒）
 
-
-#### Example
+##### Example
 
 ``` java
     public void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId) {
@@ -348,77 +343,66 @@ duration
     }
 ``` 
 
-
 ***
 
-+ onClickedAd
+#### onClickedAd
 
 広告がクリックされ、ストアや外部リンクへ遷移した時に呼ばれます。
 
-
-#### Declaration
+##### Declaration
 
 ``` java
 onClickedAd(String zoneId)
 ``` 
 
-#### Parameters
+##### Parameters
 
-zoneId
+* *zoneId*
 
 広告がクリックされたゾーンの識別子
 
-
 ***
 
-+ onClosedAd
+#### onClosedAd(StringzoneId)
 
 広告が閉じられた際に呼ばれます。
 
-
-#### Declaration
+##### Declaration
 
 ``` java
 void onClosedAd(StringzoneId)
 ``` 
 
+##### Parameters
 
-#### Parameters
+* *zoneId*
 
-zoneId
-
-広告が閉じられたゾーンの識別子
-
+  広告が閉じられたゾーンの識別子
 
 ***
 
-+ onFailed
+#### onFailed(FailNotificationReason reason, String zoneId)
 
 SDK 内でエラーを検知した際に呼ばれます。  
 発生タイミングは不定ですので、ログ出力やエラー計測以外の**具体的な処理（ビジネスロジック等）を行わないで**下さい。
 
-#### Declaration
+##### Declaration
 
 ``` java
 void onFailed(FailNotificationReason reason, String zoneId)
 ```
 
-#### Parameters
+##### Parameters
 
-zoneId
+* *zoneId*
 
-エラーに関連するゾーンの識別子
+  エラーに関連するゾーンの識別子
 
-reason
+* *reason*
 
-エラーの理由を示す列挙値
-
-
-***
-
+  エラーの理由を示す列挙値
 
 ## FailNotificationReason Enum
-
 
 maio SDK のエラー種別（アプリ側への通知内容）
 
