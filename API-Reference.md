@@ -321,6 +321,9 @@ void onStartedAd(String zoneId)
 
 #### onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)
 
+広告の再生が終了したら呼ばれます。  
+最初の再生終了時にのみ呼ばれ、リプレイ再生の終了時には呼ばれません。
+
 ##### Declaration
 
 ``` java
