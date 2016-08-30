@@ -279,9 +279,26 @@ void onChangedCanShow(String zoneId, boolean newValue) {
 
 ``` 
 
-
 ***
 
+#### onOpenAd(String zoneId)
+
+広告が再生される直前に呼ばれます。  
+最初の再生開始の直前にのみ呼ばれ、リプレイ再生の直前には呼ばれません。
+
+##### Declaration
+
+``` java
+void onOpenAd(String zoneId)
+```
+
+##### Parameters
+
+* *zoneId*
+
+  広告が表示されるゾーンの識別子
+
+***
 
 #### onStartedAd(String zoneId)
 
