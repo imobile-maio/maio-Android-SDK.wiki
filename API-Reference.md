@@ -1,11 +1,10 @@
 ### MaioAds Class
-
-+ getSdkVersion
-+ init
-+ setAdTestMode
-+ setMaioAdsListener
-+ canShow
-+ show
+[getSdkVersion()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#getsdkversion)  
+[init(Activity activity, String mediaId, MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#initactivity-activity-string-mediaid-maioadslistener-listener)  
+[setAdTestMode(boolean testMode)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#setadtestmodeboolean-testmode)  
+[setMaioAdsListener(final MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#setmaioadslistenerfinal-maioadslistener-listener)  
+[canShow()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#canshow)  
+[show()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#show)
 
 
 ### MaioAdsListener Class
@@ -34,8 +33,7 @@
 
 ## MaioAds Class
 
-
-+ getSdkVersion
+#### getSdkVersion()
 
 maio SDK のバージョンを返します。
 
@@ -51,7 +49,7 @@ v1.0.2 以降
 
 ***
 
-+ init
+#### init(Activity activity, String mediaId, MaioAdsListener listener)
 
 SDK のセットアップを開始します。
 
@@ -116,7 +114,7 @@ SDK からの通知を受け取るデリゲート。
 
 ***
 
-+ setAdTestMode
+#### setAdTestMode(boolean testMode)
 
 広告の配信テストを行うかどうかを設定します。
 
@@ -147,7 +145,7 @@ testMode
 
 ***
 
-+ setMaioAdsListener
+#### setMaioAdsListener(final MaioAdsListener listener)
 
 maio SDK からの通知を受け取るデリゲートをセットします。
 
@@ -166,7 +164,7 @@ maio SDK から通知を受け取るデリゲート
 
 ***
 
-+ canShow
+#### canShow()
 
 ゾーンの広告表示準備が整っていれば YES、そうでなければ NO を返します。
 
@@ -206,7 +204,7 @@ zoneId
 
 ***
 
-+ show
+#### show()
 
 ゾーンの広告を表示します。
 
