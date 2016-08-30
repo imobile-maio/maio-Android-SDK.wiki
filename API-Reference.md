@@ -406,26 +406,26 @@ void onFailed(FailNotificationReason reason, String zoneId)
 
 maio SDK のエラー種別（アプリ側への通知内容）
 
-AD_STOCK_OUT
+* *AD_STOCK_OUT*
 
-広告在庫切れ
+  広告在庫切れ
 
-RESPONSE
+* *RESPONSE*
 
-レスポンスエラー(サーバからのレスポンスの形式に問題がある)
+  レスポンスエラー(サーバからのレスポンスの形式に問題がある)
 
-NETWORK_NOT_READY
+* *NETWORK_NOT_READY*
 
-ネットワークエラー(ネットワークの利用かできない)
+  ネットワークエラー(ネットワークの利用かできない)
 
-NETWORK
+* *NETWORK*
 
-ネットワークエラー(タイムアウト等の通信エラー全般)
+  ネットワークエラー(タイムアウト等の通信エラー全般)
 
-UNKNOWN
+* *UNKNOWN*
 
-不明なエラー(非同期処理中の予期しないエラー、広告を閉じようとしたときにViewが存在していない等)
+  不明なエラー(非同期処理中の予期しないエラー、広告を閉じようとしたときにViewが存在していない等)
 
-VIDEO
+* *VIDEO*
 
-動画の再生エラー
+  動画の再生エラー
