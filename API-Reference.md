@@ -68,6 +68,7 @@ SDK のセットアップを開始します。
 
 ``` java
     MaioAds.init(this, MEDIA_ID, new MaioAdsListener() {
+
         // SDK準備完了の処理
         @Override
         public void onInitialized() {}
