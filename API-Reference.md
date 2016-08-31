@@ -68,36 +68,36 @@ SDK のセットアップを開始します。
 
 ``` java
     MaioAds.init(this, MEDIA_ID, new MaioAdsListener() {
-        //SDK準備完了の処理
+        // SDK準備完了の処理
         @Override
         public void onInitialized() {}
 
-        //変更時の処理
+        // 変更時の処理
         @Override
         public void onChangedCanShow(String zoneId, boolean newValue) {}
         
         @Override
-        //再生直前に呼ばれる処理
+        // 再生直前に呼ばれる処理
         public void onOpenAd(String zoneId) {}
         
         @Override
-        //再生時に呼ばれる処理
+        // 再生時に呼ばれる処理
         public void onStartedAd(String zoneId) {}
         
         @Override
-        //再生終了時に呼ばれる処理
+        // 再生終了時に呼ばれる処理
         public void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId) {}
         
         @Override
-        //広告が閉じられた際の処理
+        // 広告が閉じられた際の処理
         public void onClosedAd(String zoneId) {}
         
         @Override
-        //広告クリック時に呼ばれる処理
-        public void onClickedAd(String zoneId){}
+        // 広告クリック時に呼ばれる処理
+        public void onClickedAd(String zoneId) {}
         
         @Override
-        //エラー時に呼ばれる処理
+        // エラー時に呼ばれる処理
         public void onFailed(FailNotificationReason reason, String zoneId) {}
     });
 ```
@@ -125,11 +125,11 @@ public static void setAdTestMode(boolean testMode)
 
 ``` java
 
-    //広告の配信テスト設定を行います。アプリをリリースする際にはコメントアウトして下さい。
+    // 広告の配信テスト設定を行います。アプリをリリースする際にはコメントアウトして下さい。
     MaioAds.setAdTestMode(true);
 
-    //動画広告初期化
-    MaioAds.init(this, MEDIA_ID, new MaioAdsListener(){
+    // 動画広告初期化
+    MaioAds.init(this, MEDIA_ID, new MaioAdsListener() {
     });
 ```
 
@@ -156,8 +156,8 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 
 #### canShow()
 
-ゾーンの広告表示準備が整っていれば `true`、そうでなければ `false` を返します。  
-※1ゾーン運用の場合。
+既定のゾーンの広告表示準備が整っていれば `true`、そうでなければ `false` を返します。  
+※ゾーンを１枠のみ運用する場合。
 
 ##### Declaration
 
@@ -177,9 +177,8 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 
 #### canShow(String zoneId)
 
-ゾーンの広告表示準備が整っていれば `true`、そうでなければ `false` を返します。  
-※ゾーンを指定する場合。
-
+指定したゾーンの広告表示準備が整っていれば `true`、そうでなければ `false` を返します。  
+※複数のゾーンを運用する場合。
 
 ##### Declaration
 
@@ -205,8 +204,8 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 
 #### show()
 
-ゾーンの広告を表示します。  
-※1ゾーン運用の場合。
+既定のゾーンの広告を表示します。  
+※ゾーンを１枠のみ運用する場合。
 
 ##### Declaration
 
@@ -226,8 +225,8 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 
 #### show(String zoneId)
 
-ゾーンの広告を表示します。  
-※ゾーンを指定する場合。
+指定したゾーンの広告を表示します。  
+※複数のゾーンを運用する場合。
 
 ##### Declaration
 
@@ -446,7 +445,7 @@ maio SDK のエラー種別（アプリ側への通知内容）
 
 * *NETWORK_NOT_READY*
 
-  ネットワークエラー(ネットワークの利用かできない)
+  ネットワークエラー(ネットワークを利用できない)
 
 * *NETWORK*
 
