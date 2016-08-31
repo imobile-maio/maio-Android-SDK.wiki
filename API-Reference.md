@@ -118,8 +118,8 @@ public static void setAdTestMode(boolean testMode)
 
 * *testMode*
 
-  広告のテスト配信を行う場合には YES、それ以外なら NO。  
-  アプリ開発中は YES にし、ストアに提出する際には NO にして下さい（既定値は NO）。
+  広告のテスト配信を行う場合には `true` 、それ以外なら `false`。  
+  アプリ開発中は `true` にし、ストアに提出する際には `false` にして下さい（既定値は `false`）。
 
 ##### Example
 
@@ -135,7 +135,7 @@ public static void setAdTestMode(boolean testMode)
 
 ***
 
-#### setMaioAdsListener(final MaioAdsListener listener)
+#### setMaioAdsListener(MaioAdsListener listener)
 
 maio SDK からの通知を受け取るデリゲートをセットします。
 
@@ -156,7 +156,7 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 
 #### canShow()
 
-ゾーンの広告表示準備が整っていれば YES、そうでなければ NO を返します。  
+ゾーンの広告表示準備が整っていれば `true`、そうでなければ `false` を返します。  
 ※1ゾーン運用の場合。
 
 ##### Declaration
@@ -177,7 +177,7 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 
 #### canShow(String zoneId)
 
-ゾーンの広告表示準備が整っていれば YES、そうでなければ NO を返します。  
+ゾーンの広告表示準備が整っていれば `true`、そうでなければ `false` を返します。  
 ※ゾーンを指定する場合。
 
 
@@ -283,7 +283,7 @@ public void onChangedCanShow(String zoneId, boolean newValue)
 
 * *newValue*
 
-  変更後のゾーンの状態。YES なら配信可能
+  変更後のゾーンの状態。`true` なら配信可能
 
 ##### Example
 
@@ -359,7 +359,7 @@ public void onFinishedAd(int playtime, boolean skipped, int duration, String zon
 
 * *skipped*
 
-  動画がスキップされていたら YES、それ以外なら NO
+  動画がスキップされていたら `true`、それ以外なら `false`
 
 * *duration*
 
