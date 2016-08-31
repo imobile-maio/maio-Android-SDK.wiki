@@ -27,7 +27,7 @@
 
 ## 対応バージョン外端末の処理
 
-  対応バージョン外端末で SDK を利用した場合に `canShow` は `false` になり、再生は一切行われません。
+  対応バージョン外端末で SDK を利用した場合に [canShow](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#canshow) は `false` になり、再生は一切行われません。
 
 ## 新規 mediaID ( zoneID ) 発行の方法
 
