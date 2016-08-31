@@ -2,7 +2,7 @@
 [getSdkVersion()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#getsdkversion)  
 [init(Activity activity, String mediaId, MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#initactivity-activity-string-mediaid-maioadslistener-listener)  
 [setAdTestMode(boolean testMode)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setadtestmodeboolean-testmode)  
-[setMaioAdsListener(final MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setmaioadslistenerfinal-maioadslistener-listener)  
+[setMaioAdsListener(MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setmaioadslistenermaioadslistener-listener)  
 [canShow()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#canshow)  
 [canShow(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#canshowstring-zoneid)  
 [show()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#show)  
