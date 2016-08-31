@@ -16,7 +16,7 @@
 [onStartedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onstartedadstring-zoneid)  
 [onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onfinishedadint-playtime-boolean-skipped-int-duration-string-zoneid)  
 [onClickedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onclickedadstring-zoneid)  
-[onClosedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onclosedadstringzoneid)  
+[onClosedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onclosedadstring-zoneid)  
 [onFailed(FailNotificationReason reason, String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onfailedfailnotificationreason-reason-string-zoneid)  
 
 ### [FailNotificationReason Enum](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#failnotificationreason-enum-1)  
