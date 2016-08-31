@@ -76,28 +76,28 @@ SDK のセットアップを開始します。
         @Override
         public void onChangedCanShow(String zoneId, boolean newValue) {}
         
-        @Override
         // 再生直前に呼ばれる処理
+        @Override
         public void onOpenAd(String zoneId) {}
         
-        @Override
         // 再生時に呼ばれる処理
+        @Override
         public void onStartedAd(String zoneId) {}
         
+        // 再生終了時に呼ばれる処理        
         @Override
-        // 再生終了時に呼ばれる処理
         public void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId) {}
         
-        @Override
         // 広告が閉じられた際の処理
+        @Override
         public void onClosedAd(String zoneId) {}
         
-        @Override
         // 広告クリック時に呼ばれる処理
+        @Override
         public void onClickedAd(String zoneId) {}
         
-        @Override
         // エラー時に呼ばれる処理
+        @Override
         public void onFailed(FailNotificationReason reason, String zoneId) {}
     });
 ```
