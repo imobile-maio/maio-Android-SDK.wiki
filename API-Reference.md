@@ -142,7 +142,7 @@ maio SDK からの通知を受け取るデリゲートをセットします。
 ##### Declaration
 
 ``` java    
-    public static void setMaioAdsListener(final MaioAdsListener listener)
+    public static void setMaioAdsListener(MaioAdsListener listener)
 ```
 
 ##### Parameters
