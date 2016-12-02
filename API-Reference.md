@@ -41,7 +41,7 @@ v1.0.2 以降
 
 #### init(Activity activity, String mediaId, MaioAdsListener listener)
 
-SDK のセットアップを開始します。
+SDK の初期化を開始します。
 
 
 ##### Declaration
