@@ -62,4 +62,4 @@ Sample
 
 ## 4. Implementation
 
-https://github.com/imobile-maio/maio-Android-SDK/wiki/Implementation
+https://github.com/imobile-maio/maio-Android-SDK/wiki/Implementation-(EN)
