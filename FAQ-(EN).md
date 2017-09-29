@@ -15,7 +15,7 @@
 ## zoneID 
   zoneID is the id of the which ads will be displayed.  
 
-## Listners are not being called.
+## Listeners are not being called.
 
   Check the following links to make sure you have set them up correctly [maioAdsListener](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#maioadslistener-class-1)
   [1. Displaying Ads](https://github.com/imobile-maio/maio-Android-SDK/wiki/Implementation#1-%E5%BA%83%E5%91%8A%E3%81%AE%E8%A1%A8%E7%A4%BA%E6%96%B9%E6%B3%95)
