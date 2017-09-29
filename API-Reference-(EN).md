@@ -454,7 +454,7 @@ maio SDK error types
 
 * *UNKNOWN*
 
-  Unknon error (threading/async tasks, file server errors etc)
+  Unknown error (threading/async tasks, file server errors etc)
 
 * *VIDEO*
 
