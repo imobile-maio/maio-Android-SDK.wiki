@@ -9,7 +9,7 @@
 </dl>
 
 ## Ads are not displaying
-  It takes a little bit of time for the SDK to initilialize. 
+  It takes a little bit of time for the SDK to initialize. 
   Also another way of troubleshooting is checking for error codes(https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#failnotificationreason-enum-1)
 
 ## zoneID 
@@ -33,6 +33,6 @@
   New media and zone ids can be created from our publisher dashboard.
  
 ## How long does it take for the SDK to finish initializing?
-SDK needs to download the video ad to display in order to initilialize. 
+SDK needs to download the video ad to display in order to initialize. 
 Depending on the throughput of the CDN and assuming a Wifi environment it takes about 3 seconds.
 On a mobile only network the amount of time is highly variable.
