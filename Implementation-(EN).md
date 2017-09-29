@@ -1,6 +1,6 @@
 ## 1. Displaying Ads
 
-Assumes you have setup the project in Android Studio ( [Android Studio](https://github.com/imobile-maio/maio-Android-SDK/wiki/Project-Setup---Android-Studio) | [Eclipse](https://github.com/imobile-maio/maio-Android-SDK/wiki/Project-Setup---Eclipse) )
+Assumes you have setup the project in Android Studio ([Android Studio](https://github.com/imobile-maio/maio-Android-SDK/wiki/Project-Setup---Android-Studio))
 
 ```java
 // Maio SDK import
@@ -161,7 +161,7 @@ if(MaioAds.canShow(ZONE_ID1)){  //Use when running 1 zone -> MaioAds.canShow()
     /**
      * @param zoneId String ZoneId that caused error
      * @param reason Enum Reason for error
-     * https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#failnotificationreason-enum-1
+     * https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#failnotificationreason-enum-1
      */
      public void onFailed(FailNotificationReason reason, String zoneId) {
          
