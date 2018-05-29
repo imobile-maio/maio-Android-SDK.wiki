@@ -40,19 +40,17 @@ Android Manifest に以下の`<activity>`タグを追加してください。
     </intent-filter>
     </activity>
     <!--MaioSDKアクティビティの設定追加 ここから-->
-    <activity
-     android:name="jp.maio.sdk.android.AdFullscreenActivity" 
-     android:label="maiosdk" 
-     android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" 
-     android:hardwareAccelerated="true" 
-     android:theme="@android:style/Theme.NoTitleBar.Fullscreen" >
-    <intent-filter>
-    <data android:scheme="jp.maio.sdk.android"/>
-    <action android:name="android.intent.action.VIEW" />
-    <category android:name="android.intent.category.DEFAULT" />
-    <category android:name="android.intent.category.BROWSABLE" />
-    </intent-filter>
-    </activity>
+  　<activity  
+          android:name="jp.maio.sdk.android.AdFullscreenActivity"  
+          android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"  
+          android:hardwareAccelerated="true"  
+          android:theme="@android:style/Theme.NoTitleBar.Fullscreen" >  
+　　</activity>
+　　<activity            
+          android:name="jp.maio.sdk.android.HtmlBasedAdActivity"            
+          android:configChanges="keyboardHidden|orientation|screenSize|screenLayout"            
+          android:theme="@android:style/Theme.NoTitleBar.Fullscreen" >
+　　</activity>
     <!-- ここまで -->
     </application>
 </manifest>
