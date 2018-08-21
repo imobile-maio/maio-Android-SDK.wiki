@@ -1,6 +1,7 @@
 ### MaioAds Class
 [getSdkVersion()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#getsdkversion)  
 [init(Activity activity, String mediaId, MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#initactivity-activity-string-mediaid-maioadslistener-listener)  
+[initWithNonDefaultMediaId(Activity activity, String mediaId, MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#initwithnondefaultmediaidactivity-activity-string-mediaid-maioadslistener-listener)  
 [setAdTestMode(boolean testMode)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setadtestmodeboolean-testmode)  
 [setMaioAdsListener(MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setmaioadslistenermaioadslistener-listener)  
 [canShow()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#canshow)  
@@ -104,6 +105,73 @@ SDK の初期化を開始します。
 ```
 
 ***
+
+#### initWithNonDefaultMediaId(Activity activity, String mediaId, MaioAdsListener listener)
+
+既定でない maio MediaId を使用して SDK の初期化を開始します。
+
+
+##### Declaration
+
+``` java
+    public static void initWithNonDefaultMediaId(Activity activity, String mediaId, MaioAdsListener listener)
+```
+
+##### Parameters
+
+* *activity*  
+
+  アプリのアクティビティ
+
+* *mediaId*  
+
+  管理画面にて発行されるアプリ識別子
+
+* *listener*  
+
+  SDK からの通知を受け取るデリゲート
+
+##### Example
+
+``` java
+  MaioAdsInstance maio = MaioAds.initWithNonDefaultMediaId(this, MEDIA_ID, new MaioAdsListener() {
+
+        // SDK準備完了の処理
+        @Override
+        public void onInitialized() {}
+
+        // 変更時の処理
+        @Override
+        public void onChangedCanShow(String zoneId, boolean newValue) {}
+        
+        // 再生直前に呼ばれる処理
+        @Override
+        public void onOpenAd(String zoneId) {}
+        
+        // 再生時に呼ばれる処理
+        @Override
+        public void onStartedAd(String zoneId) {}
+        
+        // 再生終了時に呼ばれる処理        
+        @Override
+        public void onFinishedAd(int playtime, boolean skipped, int duration, String zoneId) {}
+        
+        // 広告が閉じられた際の処理
+        @Override
+        public void onClosedAd(String zoneId) {}
+        
+        // 広告クリック時に呼ばれる処理
+        @Override
+        public void onClickedAd(String zoneId) {}
+        
+        // エラー時に呼ばれる処理
+        @Override
+        public void onFailed(FailNotificationReason reason, String zoneId) {}
+    });
+```
+
+***
+
 
 #### setAdTestMode(boolean testMode)
 
