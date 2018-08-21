@@ -22,6 +22,15 @@
 
 ### [FailNotificationReason Enum](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#failnotificationreason-enum-1)  
 
+### MaioAdsInstance Class
+
+[setAdTestMode(boolean testMode)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#setadtestmodeboolean-testmode-1)  
+[setMaioAdsListener(MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#setmaioadslistenermaioadslistener-listener-1)  
+[canShow()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#canshow-1)  
+[canShow(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#canshowstring-zoneid-1)  
+[show()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#show-1)  
+[show(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/_edit#showstring-zoneid-1)
+
 ## MaioAds Class
 
 #### getSdkVersion()
@@ -527,3 +536,150 @@ maio SDK のエラー種別（アプリ側への通知内容）
 * *VIDEO*
 
   動画の再生エラー
+
+## MaioAdsInstance Class
+
+#### setAdTestMode(boolean testMode)
+
+広告の配信テストを行うかどうかを設定します。
+
+##### Declaration
+
+``` java
+public static void setAdTestMode(boolean testMode)
+```
+
+##### Parameters
+
+* *testMode*
+
+  広告のテスト配信を行う場合には `true` 、それ以外なら `false`。  
+  アプリ開発中は `true` にし、ストアに提出する際には `false` にして下さい（既定値は `false`）。
+
+#### setMaioAdsListener(MaioAdsListener listener)
+
+maio SDK からの通知を受け取るデリゲートをセットします。
+
+##### Declaration
+
+``` java    
+    public static void setMaioAdsListener(MaioAdsListener listener)
+```
+
+##### Parameters
+
+* *listener*
+
+  maio SDK から通知を受け取るデリゲート
+
+***
+
+#### canShow()
+
+既定のゾーンの広告表示準備が整っていれば `true`、そうでなければ `false` を返します。  
+※ゾーンを１枠のみ運用する場合。
+
+##### Declaration
+
+``` java
+    public static boolean canShow()
+```
+
+##### Example
+
+``` java
+  MaioAdsInstance maio = MaioAds.initWithNonDefaultMediaId(this, MEDIA_ID, new MaioAdsListener() 
+
+    ...
+
+    if (maio.canShow()) {
+        maio.show();
+    }
+```
+
+***
+
+#### canShow(String zoneId)
+
+指定したゾーンの広告表示準備が整っていれば `true`、そうでなければ `false` を返します。  
+※複数のゾーンを運用する場合。
+
+##### Declaration
+
+``` java
+    public static boolean canShow(String zoneId)
+```
+
+##### Parameters
+
+* *zoneId*
+
+  広告の表示準備が整っているか確認したいゾーンの識別子
+
+##### Example
+
+``` java
+    MaioAdsInstance maio = MaioAds.initWithNonDefaultMediaId(this, MEDIA_ID, new MaioAdsListener() 
+
+    ...
+
+    if(maio.canShow(ZONE_ID1)) {
+        maio.show(ZONE_ID1);
+    }
+```
+
+***
+
+#### show()
+
+既定のゾーンの広告を表示します。  
+※ゾーンを１枠のみ運用する場合。
+
+##### Declaration
+
+``` java
+    public static void show()
+```
+
+##### Example
+
+``` java
+    MaioAdsInstance maio = MaioAds.initWithNonDefaultMediaId(this, MEDIA_ID, new MaioAdsListener() 
+
+    ...
+
+    if (maio.canShow()) {
+        maio.show();
+    }
+```
+
+***
+
+#### show(String zoneId)
+
+指定したゾーンの広告を表示します。  
+※複数のゾーンを運用する場合。
+
+##### Declaration
+
+``` java
+    public static void show(String zoneId)
+```
+
+##### Parameters
+
+* *zoneId*
+
+  広告を表示したいゾーンの識別子
+
+##### Example
+
+``` java
+    MaioAdsInstance maio = MaioAds.initWithNonDefaultMediaId(this, MEDIA_ID, new MaioAdsListener() 
+
+    ...
+
+    if(maio.canShow(ZONE_ID1)) {
+        maio.show(ZONE_ID1);
+    }
+```
