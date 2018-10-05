@@ -1,7 +1,7 @@
 ### MaioAds Class
 [getSdkVersion()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#getsdkversion)  
 [init(Activity activity, String mediaId, MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#initactivity-activity-string-mediaid-maioadslistener-listener)  
-[initWithNonDefaultMediaId(Activity activity, String mediaId, MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference/#initwithnondefaultmediaidactivity-activity-string-mediaid-maioadslistener-listener)  
+[initWithNonDefaultMediaId(Activity activity, String mediaId, MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#initwithnondefaultmediaidactivity-activity-string-mediaid-maioadslistener-listener)  
 [setAdTestMode(boolean testMode)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setadtestmodeboolean-testmode)  
 [setMaioAdsListener(MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setmaioadslistenermaioadslistener-listener)  
 [canShow()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#canshow)  
