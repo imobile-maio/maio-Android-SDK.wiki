@@ -1,25 +1,25 @@
 ### MaioAds Class
-[getSdkVersion()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#getsdkversion)  
-[init(Activity activity, String mediaId, MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#initactivity-activity-string-mediaid-maioadslistener-listener)  
-[setAdTestMode(boolean testMode)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setadtestmodeboolean-testmode)  
-[setMaioAdsListener(MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#setmaioadslistenermaioadslistener-listener)  
-[canShow()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#canshow)  
-[canShow(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#canshowstring-zoneid)  
-[show()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#show)  
-[show(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#showstring-zoneid)
+[getSdkVersion()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#getsdkversion)  
+[init(Activity activity, String mediaId, MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#initactivity-activity-string-mediaid-maioadslistener-listener)  
+[setAdTestMode(boolean testMode)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#setadtestmodeboolean-testmode)  
+[setMaioAdsListener(MaioAdsListener listener)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#setmaioadslistenermaioadslistener-listener)  
+[canShow()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#canshow)  
+[canShow(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#canshowstring-zoneid)  
+[show()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#show)  
+[show(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#showstring-zoneid)
 
 ### MaioAdsListener Class
 
-[onInitialized()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#oninitialized)  
-[onChangedCanShow(String zoneId, boolean newValue)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onchangedcanshowstring-zoneid-boolean-newvalue)  
-[onOpenAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onopenadstring-zoneid)  
-[onStartedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onstartedadstring-zoneid)  
-[onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onfinishedadint-playtime-boolean-skipped-int-duration-string-zoneid)  
-[onClickedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onclickedadstring-zoneid)  
-[onClosedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onclosedadstring-zoneid)  
-[onFailed(FailNotificationReason reason, String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#onfailedfailnotificationreason-reason-string-zoneid)  
+[onInitialized()](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#oninitialized)  
+[onChangedCanShow(String zoneId, boolean newValue)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#onchangedcanshowstring-zoneid-boolean-newvalue)  
+[onOpenAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#onopenadstring-zoneid)  
+[onStartedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#onstartedadstring-zoneid)  
+[onFinishedAd(int playtime, boolean skipped, int duration, String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#onfinishedadint-playtime-boolean-skipped-int-duration-string-zoneid)  
+[onClickedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#onclickedadstring-zoneid)  
+[onClosedAd(String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#onclosedadstring-zoneid)  
+[onFailed(FailNotificationReason reason, String zoneId)](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#onfailedfailnotificationreason-reason-string-zoneid)  
 
-### [FailNotificationReason Enum](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference#failnotificationreason-enum-1)  
+### [FailNotificationReason Enum](https://github.com/imobile-maio/maio-Android-SDK/wiki/API-Reference-(EN)#failnotificationreason-enum-1)    
 
 ## MaioAds Class
 
