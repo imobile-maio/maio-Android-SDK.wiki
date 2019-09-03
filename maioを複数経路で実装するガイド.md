@@ -26,10 +26,17 @@ AdMobメディエーションに maio を導入する方法は以下のガイド
 ※ "Step 3: Import the maio SDK and adapter" はアダプターのみ導入してください。  
 ※ maio SDK とアダプターはバージョンを合わせてお使いください。新しい maio SDK がリリースされた後、対応したアダプターが maio SDK のバージョンと合わせてリリースされる為です。
 
-**maio SDK と maio AdMob Mediation Adapter のバージョン（maio SDK v1.1.8の場合）**
+**maio SDK と maio AdMob Mediation Adapter のバージョン（v1.1.7.0 の場合）**
 ```gradle
 dependencies {
-   implementation 'com.maio:android-sdk:1.1.8'
+   implementation 'com.maio:android-sdk:1.1.7'
+   implementation 'com.google.ads.mediation:maio:1.1.7.0'
+}
+```
+
+※ maio AdMob Mediation Adapter v1.1.8.0 以降は maio SDK の追加は不要です
+```gradle
+dependencies {
    implementation 'com.google.ads.mediation:maio:1.1.8.0'
 }
 ```
